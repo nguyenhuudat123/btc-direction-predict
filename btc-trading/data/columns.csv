@@ -1,0 +1,117 @@
+Danh sách các cột (có đánh số):
+  1. open_nor
+  2. high_nor
+  3. low_nor
+  4. close_nor
+  5. volume_nor
+  6. price_returns_pct_nor
+  7. log_returns_nor
+  8. price_roc_3_nor
+  9. price_roc_6_nor
+ 10. price_roc_12_nor
+ 11. roc_12_nor
+ 12. roc_24_nor
+ 13. high_low_spread_ratio_nor
+ 14. close_vs_open_ratio_nor
+ 15. price_position_in_range_nor
+ 16. range_expansion_nor
+ 17. ema_9_nor
+ 18. ema_21_nor
+ 19. ema_50_nor
+ 20. ema_100_nor
+ 21. ema_200_nor
+ 22. ema_distance_9_nor
+ 23. ema_distance_21_nor
+ 24. ema_distance_50_nor
+ 25. ema_12_nor
+ 26. ema_26_nor
+ 27. ema_cross_12_26_nor
+ 28. ema_cross_9_21_nor
+ 29. trend_alignment_nor
+ 30. macd_line_nor
+ 31. macd_signal_nor
+ 32. macd_histogram_nor
+ 33. macd_fast_nor
+ 34. macd_fast_signal_nor
+ 35. adx_14_nor
+ 36. parabolic_sar_nor
+ 37. aroon_up_nor
+ 38. aroon_down_nor
+ 39. aroon_oscillator_nor
+ 40. trix_nor
+ 41. rsi_14_nor
+ 42. rsi_21_nor
+ 43. rsi_9_nor
+ 44. stoch_rsi_nor
+ 45. stoch_k_nor
+ 46. stoch_d_nor
+ 47. stoch_k_fast_nor
+ 48. stoch_d_fast_nor
+ 49. williams_r_nor
+ 50. cci_14_nor
+ 51. cci_20_nor
+ 52. coppock_curve_nor
+ 53. ultimate_oscillator_nor
+ 54. cmo_nor
+ 55. momentum_10_nor
+ 56. momentum_14_nor
+ 57. price_velocity_nor
+ 58. price_acceleration_nor
+ 59. tick_direction_nor
+ 60. tick_momentum_5_nor
+ 61. consecutive_up_nor
+ 62. consecutive_down_nor
+ 63. volume_sma_20_nor
+ 64. volume_sma_14_nor
+ 65. volume_delta_20_nor
+ 66. volume_delta_14_nor
+ 67. obv_nor
+ 68. obv_roc_nor
+ 69. vwap_nor
+ 70. vwap_deviation_nor
+ 71. volume_spike_14_nor
+ 72. volume_spike_28_nor
+ 73. volume_price_corr_nor
+ 74. cmf_nor
+ 75. pvt_nor
+ 76. bb_upper_nor
+ 77. bb_middle_nor
+ 78. bb_lower_nor
+ 79. bb_width_nor
+ 80. bb_position_nor
+ 81. bb_squeeze_nor
+ 82. atr_14_nor
+ 83. atr_normalized_nor
+ 84. true_range_nor
+ 85. true_range_normalized_nor
+ 86. kc_upper_nor
+ 87. kc_middle_nor
+ 88. kc_lower_nor
+ 89. volatility_percentile_nor
+ 90. fib_retracement_nor
+ 91. engulfing_bullish_nor
+ 92. engulfing_bearish_nor
+ 93. hammer_nor
+ 94. shooting_star_nor
+ 95. doji_nor
+ 96. distance_to_high_20_nor
+ 97. distance_to_low_20_nor
+ 98. breakout_up_nor
+ 99. breakout_down_nor
+100. rolling_mean_14_nor
+101. rolling_std_14_nor
+102. rolling_skew_14_nor
+103. rolling_kurtosis_14_nor
+104. rolling_mean_28_nor
+105. rolling_std_28_nor
+106. rolling_skew_28_nor
+107. rolling_kurtosis_28_nor
+108. autocorr_1_nor
+109. autocorr_5_nor
+110. mass_index_nor
+111. bid_ask_spread_proxy_nor
+112. amihud_illiquidity_nor
+113. timestamp
+114. future_close
+115. price_change_pct
+116. target0.5

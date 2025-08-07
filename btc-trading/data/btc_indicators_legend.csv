@@ -1,0 +1,119 @@
+,Column_Name,Full_Name,Description,Category
+1,open,Open Price,Opening price of the period,Basic OHLCV
+2,high,High Price,Highest price of the period,Basic OHLCV
+3,low,Low Price,Lowest price of the period,Basic OHLCV
+4,close,Close Price,Closing price of the period,Basic OHLCV
+5,volume,Volume,Trading volume for the period,Basic OHLCV
+6,price_returns_pct,Price Returns %,Percentage change in closing price,Price Action & Returns
+7,log_returns,Log Returns,Logarithmic returns of closing price,Price Action & Returns
+8,price_roc_3,Price ROC 3,Rate of change over 3 periods,Price Action & Returns
+9,price_roc_6,Price ROC 6,Rate of change over 6 periods,Price Action & Returns
+10,price_roc_12,Price ROC 12,Rate of change over 12 periods,Price Action & Returns
+11,roc_12,ROC 12,Rate of change over 12 periods (duplicate),Price Action & Returns
+12,roc_24,ROC 24,Rate of change over 24 periods,Price Action & Returns
+13,high_low_spread_ratio,High-Low Spread Ratio,Range relative to closing price,Price Action & Returns
+14,close_vs_open_ratio,Close vs Open Ratio,Ratio of close to open price,Price Action & Returns
+15,price_position_in_range,Price Position in Range,Position within high-low range (0-1),Price Action & Returns
+16,range_expansion,Range Expansion,Current range vs 14-period average range,Price Action & Returns
+17,ema_9,EMA 9,Exponential Moving Average (9 periods),Trend Indicators
+18,ema_12,EMA 12,Exponential Moving Average (12 periods),Trend Indicators
+19,ema_21,EMA 21,Exponential Moving Average (21 periods),Trend Indicators
+20,ema_26,EMA 26,Exponential Moving Average (26 periods),Trend Indicators
+21,ema_50,EMA 50,Exponential Moving Average (50 periods),Trend Indicators
+22,ema_100,EMA 100,Exponential Moving Average (100 periods),Trend Indicators
+23,ema_200,EMA 200,Exponential Moving Average (200 periods),Trend Indicators
+24,ema_distance_9,EMA Distance 9,Distance from price to EMA 9 (%),Trend Indicators
+25,ema_distance_21,EMA Distance 21,Distance from price to EMA 21 (%),Trend Indicators
+26,ema_distance_50,EMA Distance 50,Distance from price to EMA 50 (%),Trend Indicators
+27,ema_cross_12_26,EMA Cross 12/26,EMA 12 vs EMA 26 signal (1/-1),Trend Indicators
+28,ema_cross_9_21,EMA Cross 9/21,EMA 9 vs EMA 21 signal (1/-1),Trend Indicators
+29,trend_alignment,Trend Alignment,Multi-timeframe trend alignment (-1/0/1),Trend Indicators
+30,macd_line,MACD Line,MACD main line (12-26 EMA),Trend Indicators
+31,macd_signal,MACD Signal,MACD signal line (9 EMA of MACD),Trend Indicators
+32,macd_histogram,MACD Histogram,MACD line minus signal line,Trend Indicators
+33,macd_fast,MACD Fast,Fast MACD (8-17 EMA),Trend Indicators
+34,macd_fast_signal,MACD Fast Signal,Fast MACD signal line,Trend Indicators
+35,adx_14,ADX 14,Average Directional Index (14 periods),Trend Indicators
+36,parabolic_sar,Parabolic SAR,Parabolic Stop and Reverse,Trend Indicators
+37,aroon_up,Aroon Up,Aroon Up indicator,Trend Indicators
+38,aroon_down,Aroon Down,Aroon Down indicator,Trend Indicators
+39,aroon_oscillator,Aroon Oscillator,Aroon Up minus Aroon Down,Trend Indicators
+40,trix,TRIX,Triple Exponential Average momentum oscillator,Trend Indicators
+41,rsi_9,RSI 9,Relative Strength Index (9 periods),Oscillators
+42,rsi_14,RSI 14,Relative Strength Index (14 periods),Oscillators
+43,rsi_21,RSI 21,Relative Strength Index (21 periods),Oscillators
+44,stoch_rsi,Stochastic RSI,Stochastic of RSI,Oscillators
+45,stoch_k,Stochastic %K,Stochastic %K indicator,Oscillators
+46,stoch_d,Stochastic %D,Stochastic %D indicator,Oscillators
+47,stoch_k_fast,Stochastic %K Fast,Fast Stochastic %K (5 periods),Oscillators
+48,stoch_d_fast,Stochastic %D Fast,Fast Stochastic %D (5 periods),Oscillators
+49,williams_r,Williams %R,Williams Percent Range,Oscillators
+50,cci_14,CCI 14,Commodity Channel Index (14 periods),Oscillators
+51,cci_20,CCI 20,Commodity Channel Index (20 periods),Oscillators
+52,coppock_curve,Coppock Curve,Coppock Curve momentum indicator,Oscillators
+53,ultimate_oscillator,Ultimate Oscillator,Ultimate Oscillator,Oscillators
+54,cmo,CMO,Chande Momentum Oscillator,Oscillators
+55,momentum_10,Momentum 10,Price momentum over 10 periods,Oscillators
+56,momentum_14,Momentum 14,Price momentum over 14 periods,Oscillators
+57,price_velocity,Price Velocity,First derivative of price,Oscillators
+58,price_acceleration,Price Acceleration,Second derivative of price,Oscillators
+59,tick_direction,Tick Direction,Direction of price movement (1/-1),Oscillators
+60,tick_momentum_5,Tick Momentum 5,5-period sum of tick directions,Oscillators
+61,consecutive_up,Consecutive Up,Consecutive upward movements,Oscillators
+62,consecutive_down,Consecutive Down,Consecutive downward movements,Oscillators
+63,volume_sma_14,Volume SMA 14,Simple moving average of volume (14),Volume Indicators
+64,volume_sma_20,Volume SMA 20,Simple moving average of volume (20),Volume Indicators
+65,volume_delta_14,Volume Delta 14,Volume deviation from 14-period average,Volume Indicators
+66,volume_delta_20,Volume Delta 20,Volume deviation from 20-period average,Volume Indicators
+67,obv,OBV,On Balance Volume,Volume Indicators
+68,obv_roc,OBV ROC,Rate of change of OBV,Volume Indicators
+69,vwap,VWAP,Volume Weighted Average Price,Volume Indicators
+70,vwap_deviation,VWAP Deviation,Price deviation from VWAP (%),Volume Indicators
+71,volume_spike_14,Volume Spike 14,Volume relative to 14-period average,Volume Indicators
+72,volume_spike_28,Volume Spike 28,Volume relative to 28-period average,Volume Indicators
+73,volume_price_corr,Volume-Price Correlation,20-period volume-price correlation,Volume Indicators
+74,cmf,CMF,Chaikin Money Flow,Volume Indicators
+75,pvt,PVT,Price Volume Trend,Volume Indicators
+76,bb_upper,Bollinger Upper,Bollinger Bands upper band,Volatility Indicators
+77,bb_middle,Bollinger Middle,Bollinger Bands middle line (SMA),Volatility Indicators
+78,bb_lower,Bollinger Lower,Bollinger Bands lower band,Volatility Indicators
+79,bb_width,Bollinger Width,Bollinger Bands width ratio,Volatility Indicators
+80,bb_position,Bollinger Position,Position within Bollinger Bands (0-1),Volatility Indicators
+81,bb_squeeze,Bollinger Squeeze,Bollinger Bands squeeze signal (True/False),Volatility Indicators
+82,atr_14,ATR 14,Average True Range (14 periods),Volatility Indicators
+83,atr_normalized,ATR Normalized,ATR normalized by closing price,Volatility Indicators
+84,true_range,True Range,True Range for current period,Volatility Indicators
+85,true_range_normalized,True Range Normalized,True Range normalized by closing price,Volatility Indicators
+86,kc_upper,Keltner Upper,Keltner Channels upper band,Volatility Indicators
+87,kc_middle,Keltner Middle,Keltner Channels middle line (EMA),Volatility Indicators
+88,kc_lower,Keltner Lower,Keltner Channels lower band,Volatility Indicators
+89,volatility_percentile,Volatility Percentile,ATR percentile rank over 252 periods,Volatility Indicators
+90,fib_retracement,Fibonacci Retracement,Fibonacci retracement level (0-1),Market Structure & Patterns
+91,engulfing_bullish,Bullish Engulfing,Bullish engulfing pattern (1/0),Market Structure & Patterns
+92,engulfing_bearish,Bearish Engulfing,Bearish engulfing pattern (1/0),Market Structure & Patterns
+93,hammer,Hammer,Hammer candlestick pattern (1/0),Market Structure & Patterns
+94,shooting_star,Shooting Star,Shooting star candlestick pattern (1/0),Market Structure & Patterns
+95,doji,Doji,Doji candlestick pattern (1/0),Market Structure & Patterns
+96,distance_to_high_20,Distance to High 20,Distance to 20-period high (%),Market Structure & Patterns
+97,distance_to_low_20,Distance to Low 20,Distance to 20-period low (%),Market Structure & Patterns
+98,breakout_up,Breakout Up,Upward breakout signal (True/False),Market Structure & Patterns
+99,breakout_down,Breakout Down,Downward breakout signal (True/False),Market Structure & Patterns
+100,rolling_mean_14,Rolling Mean 14,Rolling mean over 14 periods,Statistical & Time Series
+101,rolling_std_14,Rolling Std 14,Rolling standard deviation over 14 periods,Statistical & Time Series
+102,rolling_skew_14,Rolling Skew 14,Rolling skewness over 14 periods,Statistical & Time Series
+103,rolling_kurtosis_14,Rolling Kurtosis 14,Rolling kurtosis over 14 periods,Statistical & Time Series
+104,rolling_mean_28,Rolling Mean 28,Rolling mean over 28 periods,Statistical & Time Series
+105,rolling_std_28,Rolling Std 28,Rolling standard deviation over 28 periods,Statistical & Time Series
+106,rolling_skew_28,Rolling Skew 28,Rolling skewness over 28 periods,Statistical & Time Series
+107,rolling_kurtosis_28,Rolling Kurtosis 28,Rolling kurtosis over 28 periods,Statistical & Time Series
+108,autocorr_1,Autocorrelation 1,Autocorrelation with lag 1,Statistical & Time Series
+109,autocorr_5,Autocorrelation 5,Autocorrelation with lag 5,Statistical & Time Series
+110,mass_index,Mass Index,Mass Index volatility indicator,Statistical & Time Series
+111,hour_of_day,Hour of Day,Hour component of timestamp (0-23),Time/Session-based
+112,day_of_week,Day of Week,Day of week component (0-6),Time/Session-based
+113,hour_sin,Hour Sin,Sine transformation of hour,Time/Session-based
+114,hour_cos,Hour Cos,Cosine transformation of hour,Time/Session-based
+115,dow_sin,Day of Week Sin,Sine transformation of day of week,Time/Session-based
+116,dow_cos,Day of Week Cos,Cosine transformation of day of week,Time/Session-based
+117,bid_ask_spread_proxy,Bid-Ask Spread Proxy,High-low range as spread proxy,Liquidity Indicators
+118,amihud_illiquidity,Amihud Illiquidity,Amihud illiquidity ratio,Liquidity Indicators
